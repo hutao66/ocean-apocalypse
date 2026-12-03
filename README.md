@@ -4,7 +4,7 @@
 
 ## 下载与启动
 
-1. 在仓库的 **Releases** 页面下载 Windows 本地 AI 版 ZIP，约 **644 MB**。
+1. 从 [GitHub 发布页](https://github.com/hutao66/ocean-apocalypse/releases/tag/windows-local-ai-2026-12-03) 下载 Windows 本地 AI 版 ZIP，约 **644 MB**。
 2. 将压缩包完整解压到本地目录。
 3. 双击 **`启动游戏（本地AI）.exe`**。模型加载后，游戏会自动打开。只想直接进入游戏时，双击 **`海洋末日.exe`**。
 
