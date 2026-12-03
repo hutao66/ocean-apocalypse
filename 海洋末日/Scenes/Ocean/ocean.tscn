@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://Scenes/Ocean/ocean.gd" id="1_ocean"]
+[ext_resource type="Shader" path="res://Scenes/Ocean/ocean.gdshader" id="2_ocean"]
+[ext_resource type="Script" path="res://Scenes/Ocean/fish_schools.gd" id="3_fish"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_water"]
+render_priority = -2
+shader = ExtResource("2_ocean")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_water"]
+material = SubResource("ShaderMaterial_water")
+size = Vector2(172, 172)
+subdivide_width = 168
+subdivide_depth = 168
+
+[node name="Ocean" type="Node3D"]
+script = ExtResource("1_ocean")
+
+[node name="FishSchools" type="MultiMeshInstance3D" parent="."]
+cast_shadow = 0
+script = ExtResource("3_fish")
+
+[node name="Surface" type="MeshInstance3D" parent="."]
+extra_cull_margin = 0.45
+cast_shadow = 0
+mesh = SubResource("PlaneMesh_water")

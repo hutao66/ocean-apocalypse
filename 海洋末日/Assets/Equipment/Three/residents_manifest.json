@@ -1,0 +1,134 @@
+{
+  "equipment": {
+    "shelter_small": {
+      "asset": "res://Assets/Equipment/Three/residents/shelter_small.glb",
+      "footprint": [
+        2,
+        1
+      ],
+      "integrated_floats": true,
+      "motion": []
+    },
+    "shelter_medium": {
+      "asset": "res://Assets/Equipment/Three/residents/shelter_medium.glb",
+      "footprint": [
+        2,
+        2
+      ],
+      "integrated_floats": true,
+      "motion": []
+    },
+    "shelter_large": {
+      "asset": "res://Assets/Equipment/Three/residents/shelter_large.glb",
+      "footprint": [
+        3,
+        2
+      ],
+      "integrated_floats": true,
+      "motion": []
+    },
+    "weather_station": {
+      "asset": "res://Assets/Equipment/Three/residents/weather_station.glb",
+      "footprint": [
+        2,
+        2
+      ],
+      "integrated_floats": false,
+      "motion": [
+        {
+          "node": "Anemometer",
+          "kind": "ambient",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "amount": 2.2
+        }
+      ]
+    },
+    "weather_station_floating": {
+      "asset": "res://Assets/Equipment/Three/residents/weather_station_floating.glb",
+      "footprint": [
+        2,
+        2
+      ],
+      "integrated_floats": true,
+      "motion": [
+        {
+          "node": "Anemometer",
+          "kind": "ambient",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "amount": 2.2
+        }
+      ]
+    },
+    "observatory": {
+      "asset": "res://Assets/Equipment/Three/residents/observatory.glb",
+      "footprint": [
+        2,
+        2
+      ],
+      "integrated_floats": false,
+      "motion": []
+    },
+    "observatory_floating": {
+      "asset": "res://Assets/Equipment/Three/residents/observatory_floating.glb",
+      "footprint": [
+        2,
+        2
+      ],
+      "integrated_floats": true,
+      "motion": []
+    },
+    "opera_house": {
+      "asset": "res://Assets/Equipment/Three/residents/opera_house.glb",
+      "footprint": [
+        3,
+        2
+      ],
+      "integrated_floats": false,
+      "motion": []
+    },
+    "opera_house_floating": {
+      "asset": "res://Assets/Equipment/Three/residents/opera_house_floating.glb",
+      "footprint": [
+        3,
+        2
+      ],
+      "integrated_floats": true,
+      "motion": []
+    },
+    "mushroom_cellar": {
+      "asset": "res://Assets/Equipment/Three/residents/mushroom_cellar.glb",
+      "footprint": [
+        2,
+        2
+      ],
+      "integrated_floats": false,
+      "motion": []
+    },
+    "mushroom_cellar_floating": {
+      "asset": "res://Assets/Equipment/Three/residents/mushroom_cellar_floating.glb",
+      "footprint": [
+        2,
+        2
+      ],
+      "integrated_floats": true,
+      "motion": []
+    },
+    "tree_planter": {
+      "asset": "res://Assets/Equipment/Three/residents/tree_planter.glb",
+      "footprint": [
+        2,
+        2
+      ],
+      "integrated_floats": true,
+      "motion": []
+    }
+  }
+}

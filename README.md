@@ -2,13 +2,16 @@
 
 从九块木板和两名幸存者开始，在被海水淹没的地球上搭建自己的浮台。打捞漂流物，做出第一壶淡水，再决定是扩建聚落、建立生产线，还是开船去岛屿与沉城找补给。
 
-## 下载与启动
+## 在 Godot 中运行
 
-1. 从 [GitHub 发布页](https://github.com/hutao66/ocean-apocalypse/releases/tag/windows-local-ai-2026-12-03) 下载 Windows 本地 AI 版 ZIP，约 **644 MB**。
-2. 将压缩包完整解压到本地目录。
-3. 双击 **`启动游戏（本地AI）.exe`**。模型加载后，游戏会自动打开。只想直接进入游戏时，双击 **`海洋末日.exe`**。
+1. 安装 **Godot 4.7.2 标准版**。游戏脚本使用 GDScript，Windows 桌面工程使用 Forward+（Direct3D 12）。[Godot 下载](https://godotengine.org/download/windows/)
+2. 克隆仓库。
 
-当前发布包适用于 Windows 64 位，在本机以 Godot 4.7.2 的 Forward+（D3D12）验证。如果本地 AI 启动器提示缺少运行库，安装 Microsoft Visual C++ x64 可再发行组件后重试。[微软运行库](https://aka.ms/vs/17/release/vc_redist.x64.exe)
+   ```powershell
+   git clone https://github.com/hutao66/ocean-apocalypse.git
+   ```
+
+3. 在 Godot 项目管理器点「导入」，选择仓库里的 `海洋末日/project.godot`。等待首次资源导入完成，按 **F5** 从游戏启动画面开始。[工程入口](海洋末日/project.godot)
 
 ## 从第一天开始
 
@@ -17,12 +20,27 @@
 - **沿海图往外走**。通过船坞准备勘察艇或潜艇，前往水上聚落、岛屿和水下废墟。建好贸易港后可以交易现货、承接合同并分批交货。
 - **按自己的顺序经营**。左侧「任务手册」提供八章路线和可选支线。「航簿」可保存与载入航次，也可以载入验收档查看各设备。
 
-## 本地 AI
+## 本地 AI（可选）
 
-Windows 版随包提供 Qwen2.5 0.5B 量化模型与 llama.cpp CPU 运行库。模型在玩家电脑上推理，解压后即可离线使用。
+游戏可以直接从 Godot 启动。要启用本地推理，请在 Windows PowerShell 中从仓库根目录依次运行以下命令。
+
+```powershell
+powershell.exe -NoProfile -File .\LocalAI\InstallLocalAI.ps1
+powershell.exe -NoProfile -File .\LocalAI\StartLocalAI.ps1
+```
+
+第一条命令下载固定版本的 Qwen2.5 0.5B 量化模型和 llama.cpp CPU 运行库，并校验文件大小及 SHA-256。第二条命令在 `127.0.0.1:18123` 启动推理服务。保持窗口运行，再回到 Godot 按 **F5**。初次下载完成后可离线使用，在 PowerShell 窗口按 **Ctrl+C** 停止服务。
 
 - 在「船上电台」向联系人发报，了解他们的专长和船况建议。
 - 在创造台填写装配需求，生成可检查、可调整的机器草案。
 - 天气和远征事件会根据当前海况选择变化，并在游戏内显示简报。
 
-退出游戏时，启动器会关闭本次推理进程。模型与运行库的许可在压缩包的 `LocalAI/licenses` 中，Godot 许可在游戏目录内。[Qwen 模型](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF) · [llama.cpp](https://github.com/ggml-org/llama.cpp)
+运行库提示缺少 DLL 时，可安装 Microsoft Visual C++ x64 可再发行组件。模型与运行库的许可随仓库提供。[微软运行库](https://aka.ms/vs/17/release/vc_redist.x64.exe) · [第三方许可](LocalAI/licenses/)
+
+## 工程目录
+
+| 目录 | 用途 |
+| --- | --- |
+| [海洋末日](海洋末日/) | Godot 工程、场景、玩法数据、模型、模型生成工具与验证脚本 |
+| [桌面伙伴检视](桌面伙伴检视/) | 桌面图鉴使用的 26 个高精度伙伴模型 |
+| [LocalAI](LocalAI/) | 本地 AI 安装和启动脚本、启动器源文件与第三方许可 |

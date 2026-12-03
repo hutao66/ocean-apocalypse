@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://ckcusml5h7lyx"]
+
+[ext_resource type="Script" uid="uid://bvpspx5j41x1c" path="res://Scenes/Main/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://Scenes/Ocean/ocean.tscn" id="2_ocean"]
+[ext_resource type="Script" uid="uid://c2srrntjynjpx" path="res://Scenes/Main/prototype_hud.gd" id="3_hud"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMaterial"]
+sky_top_color = Color(0.16, 0.46, 0.66, 1)
+sky_horizon_color = Color(0.61, 0.81, 0.86, 1)
+ground_bottom_color = Color(0.14, 0.33, 0.38, 1)
+ground_horizon_color = Color(0.61, 0.81, 0.86, 1)
+sun_angle_max = 17.0
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("SkyMaterial")
+
+[sub_resource type="Environment" id="WorldEnvironment"]
+background_mode = 2
+sky = SubResource("Sky")
+ambient_light_source = 3
+ambient_light_color = Color(0.72, 0.84, 0.92, 1)
+ambient_light_energy = 0.53
+tonemap_mode = 2
+ssao_radius = 1.6
+ssao_intensity = 1.8
+
+[node name="Main" type="Node3D" unique_id=838918724]
+script = ExtResource("1_main")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=290678310]
+environment = SubResource("WorldEnvironment")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=936319359]
+light_color = Color(1, 0.87, 0.66, 1)
+light_energy = 1.65
+shadow_enabled = true
+directional_shadow_max_distance = 52.0
+
+[node name="Ocean" parent="." unique_id=405985009 instance=ExtResource("2_ocean")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.25528622)
+
+[node name="Platform" type="Node3D" parent="." unique_id=2039832385]
+
+[node name="Equipment" type="Node3D" parent="." unique_id=1986382287]
+
+[node name="Debris" type="Node3D" parent="." unique_id=1030644201]
+
+[node name="Camera" type="Camera3D" parent="." unique_id=1247570741]
+projection = 1
+current = true
+size = 12.9
+far = 140.0
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1525897560]
+script = ExtResource("3_hud")

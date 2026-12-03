@@ -1,0 +1,4118 @@
+{
+  "organic_mill": {
+    "asset": "res://Assets/Equipment/Three/industrial/organic_mill.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "rollers"
+    ],
+    "motion": [
+      {
+        "node": "Roller1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "Roller2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.61
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "oil_clarifier": {
+    "asset": "res://Assets/Equipment/Three/industrial/oil_clarifier.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "filterTrain"
+    ],
+    "motion": [
+      {
+        "node": "DriveRotor",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "fiber_binder_kettle": {
+    "asset": "res://Assets/Equipment/Three/industrial/fiber_binder_kettle.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "jacket"
+    ],
+    "motion": [
+      {
+        "node": "Agitator",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.4
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "fermentation_vat": {
+    "asset": "res://Assets/Equipment/Three/industrial/fermentation_vat.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "jacket"
+    ],
+    "motion": [
+      {
+        "node": "Agitator",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.4
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "biopolymer_press": {
+    "asset": "res://Assets/Equipment/Three/industrial/biopolymer_press.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "isotope_analyzer": {
+    "asset": "res://Assets/Equipment/Three/industrial/isotope_analyzer.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "analyzer"
+    ],
+    "motion": [
+      {
+        "node": "SampleCarousel",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.32
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "air_separator": {
+    "asset": "res://Assets/Equipment/Three/industrial/air_separator.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "tower"
+    ],
+    "motion": [
+      {
+        "node": "IntakeFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "gas_compressor": {
+    "asset": "res://Assets/Equipment/Three/industrial/gas_compressor.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "compressor"
+    ],
+    "motion": [
+      {
+        "node": "CompressorPiston1",
+        "kind": "slide",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.075
+      },
+      {
+        "node": "CompressorPiston2",
+        "kind": "slide",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.05499999999999999
+      },
+      {
+        "node": "CompressorFlywheel",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "scrubber": {
+    "asset": "res://Assets/Equipment/Three/industrial/scrubber.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "tower"
+    ],
+    "motion": [
+      {
+        "node": "IntakeFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "chemical_extractor": {
+    "asset": "res://Assets/Equipment/Three/industrial/chemical_extractor.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "jacket"
+    ],
+    "motion": [
+      {
+        "node": "Agitator",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.4
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "membrane_lab": {
+    "asset": "res://Assets/Equipment/Three/industrial/membrane_lab.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "membraneSkid"
+    ],
+    "motion": [
+      {
+        "node": "MembranePump",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "vacuum_distiller": {
+    "asset": "res://Assets/Equipment/Three/industrial/vacuum_distiller.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "tower"
+    ],
+    "motion": [
+      {
+        "node": "IntakeFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "brine_evaporator": {
+    "asset": "res://Assets/Equipment/Three/industrial/brine_evaporator.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "jacket"
+    ],
+    "motion": [
+      {
+        "node": "Agitator",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.4
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "cascade_separator": {
+    "asset": "res://Assets/Equipment/Three/industrial/cascade_separator.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "filterTrain"
+    ],
+    "motion": [
+      {
+        "node": "DriveRotor",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "salt_crystallizer": {
+    "asset": "res://Assets/Equipment/Three/industrial/salt_crystallizer.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "jacket"
+    ],
+    "motion": [
+      {
+        "node": "Agitator",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.4
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "solution_mixer": {
+    "asset": "res://Assets/Equipment/Three/industrial/solution_mixer.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "jacket"
+    ],
+    "motion": [
+      {
+        "node": "Agitator",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.4
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "solution_crystallizer": {
+    "asset": "res://Assets/Equipment/Three/industrial/solution_crystallizer.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "jacket"
+    ],
+    "motion": [
+      {
+        "node": "Agitator",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.4
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "potable_polisher": {
+    "asset": "res://Assets/Equipment/Three/industrial/potable_polisher.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "filterTrain"
+    ],
+    "motion": [
+      {
+        "node": "DriveRotor",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "wash_reclaimer": {
+    "asset": "res://Assets/Equipment/Three/industrial/wash_reclaimer.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "wetTable"
+    ],
+    "motion": [
+      {
+        "node": "WashTray",
+        "kind": "slide",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.03
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "sorting_drum": {
+    "asset": "res://Assets/Equipment/Three/industrial/sorting_drum.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "rotaryDrum"
+    ],
+    "motion": [
+      {
+        "node": "ProcessDrum",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.45
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "ore_washing_pit": {
+    "asset": "res://Assets/Equipment/Three/industrial/ore_washing_pit.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "wetTable"
+    ],
+    "motion": [
+      {
+        "node": "WashTray",
+        "kind": "slide",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.046
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "iron_reduction_furnace": {
+    "asset": "res://Assets/Equipment/Three/industrial/iron_reduction_furnace.glb",
+    "footprint": [
+      3,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "furnace"
+    ],
+    "motion": [
+      {
+        "node": "FurnaceShuttle",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.15
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "mill_tailings": {
+    "asset": "res://Assets/Equipment/Three/industrial/mill_tailings.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "filterTrain"
+    ],
+    "motion": [
+      {
+        "node": "DriveRotor",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "carbon_recovery_cells": {
+    "asset": "res://Assets/Equipment/Three/industrial/carbon_recovery_cells.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "tower"
+    ],
+    "motion": [
+      {
+        "node": "IntakeFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "salvage_wash": {
+    "asset": "res://Assets/Equipment/Three/industrial/salvage_wash.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "wetTable"
+    ],
+    "motion": [
+      {
+        "node": "WashTray",
+        "kind": "slide",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.025
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "manual_sorter": {
+    "asset": "res://Assets/Equipment/Three/industrial/manual_sorter.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "wetTable"
+    ],
+    "motion": [
+      {
+        "node": "WashTray",
+        "kind": "slide",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.06
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "spectrum_sorter": {
+    "asset": "res://Assets/Equipment/Three/industrial/spectrum_sorter.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "analyzer"
+    ],
+    "motion": [
+      {
+        "node": "SampleCarousel",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.32
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "spectrum_assay": {
+    "asset": "res://Assets/Equipment/Three/industrial/spectrum_assay.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "analyzer"
+    ],
+    "motion": [
+      {
+        "node": "SampleCarousel",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.32
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "glass_kiln": {
+    "asset": "res://Assets/Equipment/Three/industrial/glass_kiln.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "furnace"
+    ],
+    "motion": [
+      {
+        "node": "FurnaceShuttle",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.15
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "glass_crusher": {
+    "asset": "res://Assets/Equipment/Three/industrial/glass_crusher.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "rollers"
+    ],
+    "motion": [
+      {
+        "node": "Roller1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "Roller2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.61
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "alloy_bench": {
+    "asset": "res://Assets/Equipment/Three/industrial/alloy_bench.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "furnace"
+    ],
+    "motion": [
+      {
+        "node": "FurnaceShuttle",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.15
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "gypsum_dryer": {
+    "asset": "res://Assets/Equipment/Three/industrial/gypsum_dryer.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "furnace"
+    ],
+    "motion": [
+      {
+        "node": "FurnaceShuttle",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.15
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "gypsum_casting_table": {
+    "asset": "res://Assets/Equipment/Three/industrial/gypsum_casting_table.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "PressRam2",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "oxidation_cell": {
+    "asset": "res://Assets/Equipment/Three/industrial/oxidation_cell.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "wetTable"
+    ],
+    "motion": [
+      {
+        "node": "WashTray",
+        "kind": "slide",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.022
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "rock_mill": {
+    "asset": "res://Assets/Equipment/Three/industrial/rock_mill.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "rollers"
+    ],
+    "motion": [
+      {
+        "node": "Roller1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "Roller2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.61
+      },
+      {
+        "node": "Roller3",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "carbonation_head": {
+    "asset": "res://Assets/Equipment/Three/industrial/carbonation_head.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "tower"
+    ],
+    "motion": [
+      {
+        "node": "IntakeFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "gas_reclaimer": {
+    "asset": "res://Assets/Equipment/Three/industrial/gas_reclaimer.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "tower"
+    ],
+    "motion": [
+      {
+        "node": "IntakeFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "element_reader": {
+    "asset": "res://Assets/Equipment/Three/industrial/element_reader.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "analyzer"
+    ],
+    "motion": [
+      {
+        "node": "SampleCarousel",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.32
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "sample_pump": {
+    "asset": "res://Assets/Equipment/Three/industrial/sample_pump.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "filterTrain"
+    ],
+    "motion": [
+      {
+        "node": "DriveRotor",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "fertilizer_crate_bench": {
+    "asset": "res://Assets/Equipment/Three/industrial/fertilizer_crate_bench.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "rack"
+    ],
+    "motion": [
+      {
+        "node": "InspectionDrawer",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "sealed_lab_glass": {
+    "asset": "res://Assets/Equipment/Three/industrial/sealed_lab_glass.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "PressRam2",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "ceramic_granulator": {
+    "asset": "res://Assets/Equipment/Three/industrial/ceramic_granulator.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "rollers"
+    ],
+    "motion": [
+      {
+        "node": "Roller1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "Roller2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.61
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "shell_filtration_pack": {
+    "asset": "res://Assets/Equipment/Three/industrial/shell_filtration_pack.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "filterTrain"
+    ],
+    "motion": [
+      {
+        "node": "DriveRotor",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "optics_polisher": {
+    "asset": "res://Assets/Equipment/Three/industrial/optics_polisher.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "analyzer"
+    ],
+    "motion": [
+      {
+        "node": "SampleCarousel",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.32
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "wash_cartridge_refill": {
+    "asset": "res://Assets/Equipment/Three/industrial/wash_cartridge_refill.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "filterTrain"
+    ],
+    "motion": [
+      {
+        "node": "DriveRotor",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "sample_vial_mold": {
+    "asset": "res://Assets/Equipment/Three/industrial/sample_vial_mold.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "PressRam2",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "ore_assay_cradle": {
+    "asset": "res://Assets/Equipment/Three/industrial/ore_assay_cradle.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "chemistry",
+      "wetTable"
+    ],
+    "motion": [
+      {
+        "node": "WashTray",
+        "kind": "slide",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.037
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "obsidian_cutter": {
+    "asset": "res://Assets/Equipment/Three/industrial/obsidian_cutter.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "rollers"
+    ],
+    "motion": [
+      {
+        "node": "Roller1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "Roller2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.61
+      },
+      {
+        "node": "Roller3",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "abrasive_media_press": {
+    "asset": "res://Assets/Equipment/Three/industrial/abrasive_media_press.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "chemistry",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "hand_power_bench": {
+    "asset": "res://Assets/Equipment/Three/industrial/hand_power_bench.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "energy",
+      "transmission"
+    ],
+    "motion": [
+      {
+        "node": "HandWheel",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.45
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "hand_dynamo": {
+    "asset": "res://Assets/Equipment/Three/industrial/hand_dynamo.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "transmission"
+    ],
+    "motion": [
+      {
+        "node": "HandWheel",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.45
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "motor_transmission": {
+    "asset": "res://Assets/Equipment/Three/industrial/motor_transmission.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "transmission"
+    ],
+    "motion": [
+      {
+        "node": "Flywheel",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.79
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "electric_boiler": {
+    "asset": "res://Assets/Equipment/Three/industrial/electric_boiler.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "energy",
+      "tower"
+    ],
+    "motion": [
+      {
+        "node": "IntakeFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "steam_turbine": {
+    "asset": "res://Assets/Equipment/Three/industrial/steam_turbine.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "energy",
+      "steamTurbine"
+    ],
+    "motion": [
+      {
+        "node": "TurbineWheel",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 1.4
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "waste_heat_boiler": {
+    "asset": "res://Assets/Equipment/Three/industrial/waste_heat_boiler.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "energy",
+      "tower"
+    ],
+    "motion": [
+      {
+        "node": "IntakeFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "heat_exchanger": {
+    "asset": "res://Assets/Equipment/Three/industrial/heat_exchanger.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "finBank"
+    ],
+    "motion": [
+      {
+        "node": "CoolingFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 1.2
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "steam_bypass_bank": {
+    "asset": "res://Assets/Equipment/Three/industrial/steam_bypass_bank.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "finBank"
+    ],
+    "motion": [
+      {
+        "node": "CoolingFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 1.2
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "sealed_nuclear": {
+    "asset": "res://Assets/Equipment/Three/industrial/sealed_nuclear.glb",
+    "footprint": [
+      3,
+      2
+    ],
+    "groups": [
+      "energy",
+      "reactor"
+    ],
+    "motion": [
+      {
+        "node": "CoolantImpeller",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "reactor_coolant_loop": {
+    "asset": "res://Assets/Equipment/Three/industrial/reactor_coolant_loop.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "finBank"
+    ],
+    "motion": [
+      {
+        "node": "CoolingFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 1.2
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "sealed_module_rack": {
+    "asset": "res://Assets/Equipment/Three/industrial/sealed_module_rack.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "rack"
+    ],
+    "motion": [
+      {
+        "node": "InspectionDrawer",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "reactor_heat_takeoff": {
+    "asset": "res://Assets/Equipment/Three/industrial/reactor_heat_takeoff.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "energy",
+      "finBank"
+    ],
+    "motion": [
+      {
+        "node": "CoolingFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 1.2
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "thermal_storage": {
+    "asset": "res://Assets/Equipment/Three/industrial/thermal_storage.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "jacket"
+    ],
+    "motion": [
+      {
+        "node": "Agitator",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.4
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "radiator_stack": {
+    "asset": "res://Assets/Equipment/Three/industrial/radiator_stack.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "finBank"
+    ],
+    "motion": [
+      {
+        "node": "CoolingFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 1.2
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "flash_evaporator": {
+    "asset": "res://Assets/Equipment/Three/industrial/flash_evaporator.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "energy",
+      "tower"
+    ],
+    "motion": [
+      {
+        "node": "IntakeFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "reflux_condenser": {
+    "asset": "res://Assets/Equipment/Three/industrial/reflux_condenser.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "energy",
+      "tower"
+    ],
+    "motion": [
+      {
+        "node": "IntakeFan",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "ice_maker": {
+    "asset": "res://Assets/Equipment/Three/industrial/ice_maker.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "furnace"
+    ],
+    "motion": [
+      {
+        "node": "FurnaceShuttle",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.15
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "ice_melt_drum": {
+    "asset": "res://Assets/Equipment/Three/industrial/ice_melt_drum.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "energy",
+      "rotaryDrum"
+    ],
+    "motion": [
+      {
+        "node": "ProcessDrum",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.31
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "coil_winder": {
+    "asset": "res://Assets/Equipment/Three/industrial/coil_winder.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "winder"
+    ],
+    "motion": [
+      {
+        "node": "Spool1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.47
+      },
+      {
+        "node": "Spool2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.47
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "induction_parts_rack": {
+    "asset": "res://Assets/Equipment/Three/industrial/induction_parts_rack.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "energy",
+      "rack"
+    ],
+    "motion": [
+      {
+        "node": "InspectionDrawer",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "generator_bus_press": {
+    "asset": "res://Assets/Equipment/Three/industrial/generator_bus_press.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "wire_draw_bench": {
+    "asset": "res://Assets/Equipment/Three/industrial/wire_draw_bench.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "rollers"
+    ],
+    "motion": [
+      {
+        "node": "Roller1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "Roller2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.61
+      },
+      {
+        "node": "Roller3",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "shielded_cable_winder": {
+    "asset": "res://Assets/Equipment/Three/industrial/shielded_cable_winder.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "winder"
+    ],
+    "motion": [
+      {
+        "node": "Spool1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.47
+      },
+      {
+        "node": "Spool2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.47
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "terminal_block_press": {
+    "asset": "res://Assets/Equipment/Three/industrial/terminal_block_press.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "energy",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "PressRam2",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "fuse_link_assembly": {
+    "asset": "res://Assets/Equipment/Three/industrial/fuse_link_assembly.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "energy",
+      "assembly"
+    ],
+    "motion": [
+      {
+        "node": "FixtureClamp",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.53
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "control_switch_assembly": {
+    "asset": "res://Assets/Equipment/Three/industrial/control_switch_assembly.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "assembly"
+    ],
+    "motion": [
+      {
+        "node": "FixtureClamp",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.32
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "bearing_and_shaft": {
+    "asset": "res://Assets/Equipment/Three/industrial/bearing_and_shaft.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "energy",
+      "transmission"
+    ],
+    "motion": [
+      {
+        "node": "Flywheel",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.79
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "flywheel_balance": {
+    "asset": "res://Assets/Equipment/Three/industrial/flywheel_balance.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "transmission"
+    ],
+    "motion": [
+      {
+        "node": "Flywheel",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.79
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "gear_reduction_assembly": {
+    "asset": "res://Assets/Equipment/Three/industrial/gear_reduction_assembly.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "transmission"
+    ],
+    "motion": [
+      {
+        "node": "Flywheel",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.79
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "radiator_fin_press": {
+    "asset": "res://Assets/Equipment/Three/industrial/radiator_fin_press.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "heat_medium_repacker": {
+    "asset": "res://Assets/Equipment/Three/industrial/heat_medium_repacker.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "energy",
+      "jacket"
+    ],
+    "motion": [
+      {
+        "node": "Agitator",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.4
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "condenser_parts_lathe": {
+    "asset": "res://Assets/Equipment/Three/industrial/condenser_parts_lathe.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "rotaryDrum"
+    ],
+    "motion": [
+      {
+        "node": "ProcessDrum",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.94
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "ice_container_station": {
+    "asset": "res://Assets/Equipment/Three/industrial/ice_container_station.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "PressRam2",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "dynamic_drive_rig": {
+    "asset": "res://Assets/Equipment/Three/industrial/dynamic_drive_rig.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "energy",
+      "winder"
+    ],
+    "motion": [
+      {
+        "node": "Spool1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.47
+      },
+      {
+        "node": "Spool2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.47
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "spring_load_press": {
+    "asset": "res://Assets/Equipment/Three/industrial/spring_load_press.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "energy",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "stored_cell_assembler": {
+    "asset": "res://Assets/Equipment/Three/industrial/stored_cell_assembler.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "energy",
+      "assembly"
+    ],
+    "motion": [
+      {
+        "node": "FixtureClamp",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.32
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "saw_bench": {
+    "asset": "res://Assets/Equipment/Three/industrial/saw_bench.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "rollers"
+    ],
+    "motion": [
+      {
+        "node": "Roller1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "fiber_twister": {
+    "asset": "res://Assets/Equipment/Three/industrial/fiber_twister.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "winder"
+    ],
+    "motion": [
+      {
+        "node": "Spool1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.47
+      },
+      {
+        "node": "Spool2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.47
+      },
+      {
+        "node": "Spool3",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.47
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "canvas_finisher": {
+    "asset": "res://Assets/Equipment/Three/industrial/canvas_finisher.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "rollers"
+    ],
+    "motion": [
+      {
+        "node": "Roller1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "Roller2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.61
+      },
+      {
+        "node": "Roller3",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "grating_press": {
+    "asset": "res://Assets/Equipment/Three/industrial/grating_press.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "PressRam2",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "PressRam3",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "metal_cutter": {
+    "asset": "res://Assets/Equipment/Three/industrial/metal_cutter.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "rollers"
+    ],
+    "motion": [
+      {
+        "node": "Roller1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "Roller2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.61
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "hinge_press": {
+    "asset": "res://Assets/Equipment/Three/industrial/hinge_press.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "PressRam2",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "coupler_press": {
+    "asset": "res://Assets/Equipment/Three/industrial/coupler_press.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "hose_weaver": {
+    "asset": "res://Assets/Equipment/Three/industrial/hose_weaver.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "winder"
+    ],
+    "motion": [
+      {
+        "node": "Spool1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.47
+      },
+      {
+        "node": "Spool2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.47
+      },
+      {
+        "node": "Spool3",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.47
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "float_assembly": {
+    "asset": "res://Assets/Equipment/Three/industrial/float_assembly.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "assembly"
+    ],
+    "motion": [
+      {
+        "node": "FixtureClamp",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.53
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "filter_cartridge_assembly": {
+    "asset": "res://Assets/Equipment/Three/industrial/filter_cartridge_assembly.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "filterTrain"
+    ],
+    "motion": [
+      {
+        "node": "DriveRotor",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.9
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "sensor_assembly": {
+    "asset": "res://Assets/Equipment/Three/industrial/sensor_assembly.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "analyzer"
+    ],
+    "motion": [
+      {
+        "node": "SampleCarousel",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.32
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "belt_winder": {
+    "asset": "res://Assets/Equipment/Three/industrial/belt_winder.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "winder"
+    ],
+    "motion": [
+      {
+        "node": "Spool1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.47
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "bearing_grinder": {
+    "asset": "res://Assets/Equipment/Three/industrial/bearing_grinder.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "rotaryDrum"
+    ],
+    "motion": [
+      {
+        "node": "ProcessDrum",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.83
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "stainless_rack": {
+    "asset": "res://Assets/Equipment/Three/industrial/stainless_rack.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "rack"
+    ],
+    "motion": [
+      {
+        "node": "InspectionDrawer",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "seed_dryer": {
+    "asset": "res://Assets/Equipment/Three/industrial/seed_dryer.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "furnace"
+    ],
+    "motion": [
+      {
+        "node": "FurnaceShuttle",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.15
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "feed_mixer": {
+    "asset": "res://Assets/Equipment/Three/industrial/feed_mixer.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "jacket"
+    ],
+    "motion": [
+      {
+        "node": "Agitator",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.4
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "rations_packer": {
+    "asset": "res://Assets/Equipment/Three/industrial/rations_packer.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "rack"
+    ],
+    "motion": [
+      {
+        "node": "InspectionDrawer",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "sample_rack": {
+    "asset": "res://Assets/Equipment/Three/industrial/sample_rack.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "rack"
+    ],
+    "motion": [
+      {
+        "node": "InspectionDrawer",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "automation_parts": {
+    "asset": "res://Assets/Equipment/Three/industrial/automation_parts.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "assembly"
+    ],
+    "motion": [
+      {
+        "node": "FixtureClamp",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.32
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "battery_service": {
+    "asset": "res://Assets/Equipment/Three/industrial/battery_service.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "assembly"
+    ],
+    "motion": [
+      {
+        "node": "FixtureClamp",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.32
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "pipe_rolling_bench": {
+    "asset": "res://Assets/Equipment/Three/industrial/pipe_rolling_bench.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "rollers"
+    ],
+    "motion": [
+      {
+        "node": "Roller1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "Roller2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.61
+      },
+      {
+        "node": "Roller3",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "steel_angle_bender": {
+    "asset": "res://Assets/Equipment/Three/industrial/steel_angle_bender.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "rollers"
+    ],
+    "motion": [
+      {
+        "node": "Roller1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "sheet_polymer_press": {
+    "asset": "res://Assets/Equipment/Three/industrial/sheet_polymer_press.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "shock_pad_press": {
+    "asset": "res://Assets/Equipment/Three/industrial/shock_pad_press.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "PressRam2",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "snap_latch_bench": {
+    "asset": "res://Assets/Equipment/Three/industrial/snap_latch_bench.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "PressRam2",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "PressRam3",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "pressure_seal_bench": {
+    "asset": "res://Assets/Equipment/Three/industrial/pressure_seal_bench.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "assembly"
+    ],
+    "motion": [
+      {
+        "node": "FixtureClamp",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.32
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "elbow_valve_shop": {
+    "asset": "res://Assets/Equipment/Three/industrial/elbow_valve_shop.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "assembly"
+    ],
+    "motion": [
+      {
+        "node": "FixtureClamp",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.53
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "nonreturn_insert": {
+    "asset": "res://Assets/Equipment/Three/industrial/nonreturn_insert.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "assembly"
+    ],
+    "motion": [
+      {
+        "node": "FixtureClamp",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.53
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "float_shell_molder": {
+    "asset": "res://Assets/Equipment/Three/industrial/float_shell_molder.glb",
+    "footprint": [
+      2,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "anchor_chain_bench": {
+    "asset": "res://Assets/Equipment/Three/industrial/anchor_chain_bench.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "PressRam2",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "insulated_coupler_latch": {
+    "asset": "res://Assets/Equipment/Three/industrial/insulated_coupler_latch.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "assembly"
+    ],
+    "motion": [
+      {
+        "node": "FixtureClamp",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.53
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "ceramic_nozzle_bench": {
+    "asset": "res://Assets/Equipment/Three/industrial/ceramic_nozzle_bench.glb",
+    "footprint": [
+      1,
+      2
+    ],
+    "groups": [
+      "logistics",
+      "assembly"
+    ],
+    "motion": [
+      {
+        "node": "FixtureClamp",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.53
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "wood_flake_mill": {
+    "asset": "res://Assets/Equipment/Three/industrial/wood_flake_mill.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "logistics",
+      "rollers"
+    ],
+    "motion": [
+      {
+        "node": "Roller1",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.61
+      },
+      {
+        "node": "Roller2",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": -0.61
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "polymer_recovery_bench": {
+    "asset": "res://Assets/Equipment/Three/industrial/polymer_recovery_bench.glb",
+    "footprint": [
+      2,
+      1
+    ],
+    "groups": [
+      "exploration",
+      "press"
+    ],
+    "motion": [
+      {
+        "node": "PressRam1",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.1
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.48
+      }
+    ],
+    "lamp": "StatusLamp"
+  }
+}

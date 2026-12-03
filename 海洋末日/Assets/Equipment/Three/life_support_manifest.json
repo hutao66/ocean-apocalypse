@@ -1,0 +1,1264 @@
+{
+  "crop_breeding_station": {
+    "asset": "res://Assets/Equipment/Three/crop_breeding_station.glb",
+    "motion": [
+      {
+        "node": "ShuttleTravel",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.1351
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "rice_paddy": {
+    "asset": "res://Assets/Equipment/Three/rice_paddy.glb",
+    "motion": [],
+    "field": true
+  },
+  "wheat_breeding_station": {
+    "asset": "res://Assets/Equipment/Three/wheat_breeding_station.glb",
+    "motion": [
+      {
+        "node": "ShuttleTravel",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.2702
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "potato_breeding_station": {
+    "asset": "res://Assets/Equipment/Three/potato_breeding_station.glb",
+    "motion": [
+      {
+        "node": "ShuttleTravel",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.2702
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "floating_farm": {
+    "asset": "res://Assets/Equipment/Three/floating_farm.glb",
+    "motion": [],
+    "field": true
+  },
+  "greenhouse": {
+    "asset": "res://Assets/Equipment/Three/greenhouse.glb",
+    "motion": [],
+    "field": true
+  },
+  "fertile_bed": {
+    "asset": "res://Assets/Equipment/Three/fertile_bed.glb",
+    "motion": [],
+    "field": true
+  },
+  "topsoil_bed": {
+    "asset": "res://Assets/Equipment/Three/topsoil_bed.glb",
+    "motion": [],
+    "field": true
+  },
+  "fertilizer_doser": {
+    "asset": "res://Assets/Equipment/Three/fertilizer_doser.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.37
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "seed_rack_wheat": {
+    "asset": "res://Assets/Equipment/Three/seed_rack_wheat.glb",
+    "motion": [],
+    "field": true
+  },
+  "seed_rack_potato": {
+    "asset": "res://Assets/Equipment/Three/seed_rack_potato.glb",
+    "motion": [],
+    "field": true
+  },
+  "seed_rack_greens": {
+    "asset": "res://Assets/Equipment/Three/seed_rack_greens.glb",
+    "motion": [],
+    "field": true
+  },
+  "harvest_counter": {
+    "asset": "res://Assets/Equipment/Three/harvest_counter.glb",
+    "motion": [
+      {
+        "node": "WorkTray",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.13
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "compost_turner": {
+    "asset": "res://Assets/Equipment/Three/compost_turner.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.42
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "compost_doser": {
+    "asset": "res://Assets/Equipment/Three/compost_doser.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.37
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "wheat_line_sower": {
+    "asset": "res://Assets/Equipment/Three/wheat_line_sower.glb",
+    "motion": [],
+    "field": true
+  },
+  "selected_potato_planter": {
+    "asset": "res://Assets/Equipment/Three/selected_potato_planter.glb",
+    "motion": [],
+    "field": true
+  },
+  "selected_greens_planter": {
+    "asset": "res://Assets/Equipment/Three/selected_greens_planter.glb",
+    "motion": [],
+    "field": true
+  },
+  "capillary_irrigator": {
+    "asset": "res://Assets/Equipment/Three/capillary_irrigator.glb",
+    "motion": [
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      },
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "raised_bed_drain": {
+    "asset": "res://Assets/Equipment/Three/raised_bed_drain.glb",
+    "motion": [
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      },
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "loam_worktable": {
+    "asset": "res://Assets/Equipment/Three/loam_worktable.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.39
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "mulch_shredder": {
+    "asset": "res://Assets/Equipment/Three/mulch_shredder.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.42
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "seed_packet_press": {
+    "asset": "res://Assets/Equipment/Three/seed_packet_press.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.11
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "coco_wick_loom": {
+    "asset": "res://Assets/Equipment/Three/coco_wick_loom.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.48
+      }
+    ]
+  },
+  "potting_tray_press": {
+    "asset": "res://Assets/Equipment/Three/potting_tray_press.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.19
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "sprinkler_head_assembly": {
+    "asset": "res://Assets/Equipment/Three/sprinkler_head_assembly.glb",
+    "motion": [
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      },
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "soil_mesh_loom": {
+    "asset": "res://Assets/Equipment/Three/soil_mesh_loom.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.48
+      }
+    ]
+  },
+  "agricultural_test_tray": {
+    "asset": "res://Assets/Equipment/Three/agricultural_test_tray.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.16405
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "leaf_composter": {
+    "asset": "res://Assets/Equipment/Three/leaf_composter.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.39
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "soil_sieve": {
+    "asset": "res://Assets/Equipment/Three/soil_sieve.glb",
+    "motion": [
+      {
+        "node": "WorkTray",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.13
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "windbreak_loom": {
+    "asset": "res://Assets/Equipment/Three/windbreak_loom.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.48
+      }
+    ]
+  },
+  "dry_seed_sorter": {
+    "asset": "res://Assets/Equipment/Three/dry_seed_sorter.glb",
+    "motion": [
+      {
+        "node": "WorkTray",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.13
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "peat_tray_blender": {
+    "asset": "res://Assets/Equipment/Three/peat_tray_blender.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.39
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "humidity_probe_rack": {
+    "asset": "res://Assets/Equipment/Three/humidity_probe_rack.glb",
+    "motion": [
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      },
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "study_seed_storage": {
+    "asset": "res://Assets/Equipment/Three/study_seed_storage.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.082025
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "fish_pen": {
+    "asset": "res://Assets/Equipment/Three/fish_pen.glb",
+    "motion": [
+      {
+        "node": "WaterImpeller",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.55
+      }
+    ],
+    "lamp": "StatusLamp",
+    "stock": "LiveStockCenter"
+  },
+  "shrimp_pen": {
+    "asset": "res://Assets/Equipment/Three/shrimp_pen.glb",
+    "motion": [
+      {
+        "node": "WaterImpeller",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.55
+      }
+    ],
+    "lamp": "StatusLamp",
+    "stock": "LiveStockCenter"
+  },
+  "seaweed_rack": {
+    "asset": "res://Assets/Equipment/Three/seaweed_rack.glb",
+    "motion": [],
+    "stock": "LiveStockCenter"
+  },
+  "eel_generator": {
+    "asset": "res://Assets/Equipment/Three/eel_generator.glb",
+    "motion": [
+      {
+        "node": "GeneratorRotor",
+        "kind": "spin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.8
+      }
+    ],
+    "stock": "LiveStockCenter"
+  },
+  "galley": {
+    "asset": "res://Assets/Equipment/Three/galley.glb",
+    "motion": [
+      {
+        "node": "CookPotMixer",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.35
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "fishing_raft": {
+    "asset": "res://Assets/Equipment/Three/fishing_raft.glb",
+    "motion": [
+      {
+        "node": "FishingRod",
+        "kind": "swing",
+        "axis": [
+          0,
+          0,
+          -1
+        ],
+        "amount": 0.2
+      }
+    ]
+  },
+  "shore_cast_net": {
+    "asset": "res://Assets/Equipment/Three/shore_cast_net.glb",
+    "motion": [
+      {
+        "node": "HaulWinch",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.46
+      },
+      {
+        "node": "HoistedGear",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.16
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "shellfish_trap": {
+    "asset": "res://Assets/Equipment/Three/shellfish_trap.glb",
+    "motion": [
+      {
+        "node": "HaulWinch",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.46
+      },
+      {
+        "node": "HoistedGear",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.16
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "puffer_oxygenator": {
+    "asset": "res://Assets/Equipment/Three/puffer_oxygenator.glb",
+    "motion": [
+      {
+        "node": "FloatCarriage",
+        "kind": "slide",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.105
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      }
+    ],
+    "lamp": "StatusLamp",
+    "stock": "LiveStockCenter"
+  },
+  "shark_mixer": {
+    "asset": "res://Assets/Equipment/Three/shark_mixer.glb",
+    "motion": [
+      {
+        "node": "SoilPaddles",
+        "kind": "spin",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "amount": 0.3
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      }
+    ],
+    "lamp": "StatusLamp",
+    "stock": "LiveStockCenter"
+  },
+  "mantis_hammer": {
+    "asset": "res://Assets/Equipment/Three/mantis_hammer.glb",
+    "motion": [
+      {
+        "node": "SpringHammer",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.19
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      }
+    ],
+    "lamp": "StatusLamp",
+    "stock": "LiveStockCenter"
+  },
+  "urchin_brush": {
+    "asset": "res://Assets/Equipment/Three/urchin_brush.glb",
+    "motion": [
+      {
+        "node": "ScreenBrush",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.5
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      }
+    ],
+    "lamp": "StatusLamp",
+    "stock": "LiveStockCenter"
+  },
+  "pelican_sorter": {
+    "asset": "res://Assets/Equipment/Three/pelican_sorter.glb",
+    "motion": [
+      {
+        "node": "WeightedSortingTray",
+        "kind": "swing",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.23
+      }
+    ],
+    "stock": "LiveStockCenter"
+  },
+  "conch_pump": {
+    "asset": "res://Assets/Equipment/Three/conch_pump.glb",
+    "motion": [
+      {
+        "node": "IntakePlunger",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.14
+      },
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      }
+    ],
+    "lamp": "StatusLamp",
+    "stock": "LiveStockCenter"
+  },
+  "intake_screen_mending": {
+    "asset": "res://Assets/Equipment/Three/intake_screen_mending.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.48
+      }
+    ]
+  },
+  "seed_net_loom": {
+    "asset": "res://Assets/Equipment/Three/seed_net_loom.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.48
+      }
+    ]
+  },
+  "oyster_tray_assembly": {
+    "asset": "res://Assets/Equipment/Three/oyster_tray_assembly.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.082025
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "shell_grit_grinder": {
+    "asset": "res://Assets/Equipment/Three/shell_grit_grinder.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.42
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "net_float_service": {
+    "asset": "res://Assets/Equipment/Three/net_float_service.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.082025
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "tide_line_press": {
+    "asset": "res://Assets/Equipment/Three/tide_line_press.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.11
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "salinity_probe_repair": {
+    "asset": "res://Assets/Equipment/Three/salinity_probe_repair.glb",
+    "motion": [
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      },
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "oxygen_sensor_service": {
+    "asset": "res://Assets/Equipment/Three/oxygen_sensor_service.glb",
+    "motion": [
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      },
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "aerator_head_maker": {
+    "asset": "res://Assets/Equipment/Three/aerator_head_maker.glb",
+    "motion": [
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      },
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "seaweed_line_station": {
+    "asset": "res://Assets/Equipment/Three/seaweed_line_station.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.48
+      }
+    ]
+  },
+  "mesh_cleaner": {
+    "asset": "res://Assets/Equipment/Three/mesh_cleaner.glb",
+    "motion": [
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      },
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.12
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "hatchery_cloth_loom": {
+    "asset": "res://Assets/Equipment/Three/hatchery_cloth_loom.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.48
+      }
+    ]
+  },
+  "fish_chill_case": {
+    "asset": "res://Assets/Equipment/Three/fish_chill_case.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.16405
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "fish_stock_crating": {
+    "asset": "res://Assets/Equipment/Three/fish_stock_crating.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.082025
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "bait_pellet_doser": {
+    "asset": "res://Assets/Equipment/Three/bait_pellet_doser.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.37
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "aquafeed_press": {
+    "asset": "res://Assets/Equipment/Three/aquafeed_press.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.19
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "feed_liner_bench": {
+    "asset": "res://Assets/Equipment/Three/feed_liner_bench.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.082025
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "kitchen_mill": {
+    "asset": "res://Assets/Equipment/Three/kitchen_mill.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.42
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "thermal_rations_shelf": {
+    "asset": "res://Assets/Equipment/Three/thermal_rations_shelf.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.16405
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "smoked_stock_pack": {
+    "asset": "res://Assets/Equipment/Three/smoked_stock_pack.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.082025
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "prep_boats_cutting": {
+    "asset": "res://Assets/Equipment/Three/prep_boats_cutting.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.16405
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "bivalve_mesh_repair": {
+    "asset": "res://Assets/Equipment/Three/bivalve_mesh_repair.glb",
+    "motion": [
+      {
+        "node": "WorkRotor",
+        "kind": "spin",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "amount": 0.48
+      }
+    ]
+  },
+  "aqua_pump_impeller": {
+    "asset": "res://Assets/Equipment/Three/aqua_pump_impeller.glb",
+    "motion": [
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      },
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.082025
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "buoy_hook_repair": {
+    "asset": "res://Assets/Equipment/Three/buoy_hook_repair.glb",
+    "motion": [
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "amount": 0.11
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "eel_support_coil_bench": {
+    "asset": "res://Assets/Equipment/Three/eel_support_coil_bench.glb",
+    "motion": [
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      },
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.082025
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "eel_electrode_partition": {
+    "asset": "res://Assets/Equipment/Three/eel_electrode_partition.glb",
+    "motion": [
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      },
+      {
+        "node": "WorkSlide",
+        "kind": "slide",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.082025
+      }
+    ],
+    "lamp": "StatusLamp"
+  },
+  "revival_chamber": {
+    "asset": "res://Assets/Equipment/Three/revival_chamber.glb",
+    "motion": [
+      {
+        "node": "GaugeNeedle",
+        "kind": "needle",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "amount": 0.86
+      }
+    ],
+    "lamp": "StatusLamp"
+  }
+}

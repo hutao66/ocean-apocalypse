@@ -1,0 +1,562 @@
+{
+  "schema": 1,
+  "species": [
+    {
+      "id": "microraptor",
+      "file": "microraptor.glb",
+      "size_bytes": 3866300,
+      "anatomy_triangles": 129654,
+      "rendered_triangles": 129702,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "2c21346b0415ccd95ccb567cf0b35446eea98e4a077d61ed48810704ca6bbbde"
+    },
+    {
+      "id": "velociraptor",
+      "file": "velociraptor.glb",
+      "size_bytes": 3692928,
+      "anatomy_triangles": 123296,
+      "rendered_triangles": 123344,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "71d43e17cf53804ea73a1fa2e3dc6b85f9c2ab4e77a7e7e1b76c96ad80df7f12"
+    },
+    {
+      "id": "oviraptor",
+      "file": "oviraptor.glb",
+      "size_bytes": 3724876,
+      "anatomy_triangles": 124724,
+      "rendered_triangles": 124772,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "8dabcbde4f82f79d1cff6d8bd88f6279927382bc1f063ebd916140558197ec6d"
+    },
+    {
+      "id": "therizinosaurus",
+      "file": "therizinosaurus.glb",
+      "size_bytes": 3581776,
+      "anatomy_triangles": 119786,
+      "rendered_triangles": 119834,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "4c5a93f8cf8221ed2ab98ad61e766a4fff75d65dc6cd8d462d8f9c160b7ba2c9"
+    },
+    {
+      "id": "tyrannosaurus",
+      "file": "tyrannosaurus.glb",
+      "size_bytes": 3435264,
+      "anatomy_triangles": 116432,
+      "rendered_triangles": 116480,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "e48c2b5fedcd820a4bf41cd7be01dde2da0d2b27617d92a98827e9c0bda8f10c"
+    },
+    {
+      "id": "spinosaurus",
+      "file": "spinosaurus.glb",
+      "size_bytes": 3487896,
+      "anatomy_triangles": 119112,
+      "rendered_triangles": 119160,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "93ed6e2be0806c362a1ac90a65762ea6e828b1b0faa4d2456d1088552bf3b463"
+    },
+    {
+      "id": "triceratops",
+      "file": "triceratops.glb",
+      "size_bytes": 4985440,
+      "anatomy_triangles": 161148,
+      "rendered_triangles": 166012,
+      "skeleton_bones": 20,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "7bc1b366632d122854981a4393ddcd4054aeef889f59fdc7888b460a2a9e01e8"
+    },
+    {
+      "id": "stegosaurus",
+      "file": "stegosaurus.glb",
+      "size_bytes": 3634196,
+      "anatomy_triangles": 122072,
+      "rendered_triangles": 122120,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "4a31a3361e6c67c641a49806ded0e325a15d2236b06f2633f87b9da619f4a90c"
+    },
+    {
+      "id": "ankylosaurus",
+      "file": "ankylosaurus.glb",
+      "size_bytes": 3545272,
+      "anatomy_triangles": 116002,
+      "rendered_triangles": 116050,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "7f598cd6fcf1c0a1ce6d03e72800b52b7f354f543c819e8ee0c0a53cc1f04ced"
+    },
+    {
+      "id": "parasaurolophus",
+      "file": "parasaurolophus.glb",
+      "size_bytes": 3496108,
+      "anatomy_triangles": 117416,
+      "rendered_triangles": 117464,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "4990aea9d74a4ecddfccb7ad562072625026512d659b07c8685f588590383752"
+    },
+    {
+      "id": "brachiosaurus",
+      "file": "brachiosaurus.glb",
+      "size_bytes": 3540652,
+      "anatomy_triangles": 118154,
+      "rendered_triangles": 118202,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "f9caabd6e27079648092fb75bd5cecb0c96b1f1c9ce55b41df591e8da9d7aadd"
+    },
+    {
+      "id": "bottlenose_dolphin",
+      "file": "bottlenose_dolphin.glb",
+      "size_bytes": 3721892,
+      "anatomy_triangles": 119564,
+      "rendered_triangles": 119952,
+      "skeleton_bones": 9,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "399e7a80020105a3e163ffe7702bda640528bf9cd496fe7bd543fd13a79f9b33"
+    },
+    {
+      "id": "humpback_whale",
+      "file": "humpback_whale.glb",
+      "size_bytes": 4320880,
+      "anatomy_triangles": 137568,
+      "rendered_triangles": 137956,
+      "skeleton_bones": 9,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "f2e29d3bbdfbdd071e7c2e606947d4f1a2284b86c25496765ee6db959bc371f5"
+    },
+    {
+      "id": "sea_lion",
+      "file": "sea_lion.glb",
+      "size_bytes": 3583744,
+      "anatomy_triangles": 119558,
+      "rendered_triangles": 119606,
+      "skeleton_bones": 8,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "9b432179fc839d46bbcf618429d0fdb14041243f9337906e332643b809a5fd60"
+    },
+    {
+      "id": "sea_otter",
+      "file": "sea_otter.glb",
+      "size_bytes": 3635672,
+      "anatomy_triangles": 119912,
+      "rendered_triangles": 119960,
+      "skeleton_bones": 8,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "c317b6f9dbb5064f523924f57b9dd4884dad9be89bb59bd2c1217ce837695ab1"
+    },
+    {
+      "id": "duck",
+      "file": "duck.glb",
+      "size_bytes": 3515684,
+      "anatomy_triangles": 121004,
+      "rendered_triangles": 121052,
+      "skeleton_bones": 8,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "5f094978453fbac9d812ee486bb537c79cc36da484674824ac3432bc291cd747"
+    },
+    {
+      "id": "pelican",
+      "file": "pelican.glb",
+      "size_bytes": 3439428,
+      "anatomy_triangles": 119712,
+      "rendered_triangles": 119760,
+      "skeleton_bones": 8,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "5e3bf8ba5795d6a970a30ccb6ed596afa675d052dbd20c305eb4d00ab65eac4d"
+    },
+    {
+      "id": "puffer",
+      "file": "puffer.glb",
+      "size_bytes": 3715908,
+      "anatomy_triangles": 117140,
+      "rendered_triangles": 117188,
+      "skeleton_bones": 8,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "3b9ac141880c2aeb6a9427cd7ce46324b924aedae136940806180139262b112e"
+    },
+    {
+      "id": "small_shark",
+      "file": "small_shark.glb",
+      "size_bytes": 3597320,
+      "anatomy_triangles": 117744,
+      "rendered_triangles": 117792,
+      "skeleton_bones": 8,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "f46da1388bb8abc20eae8cab2c0ca4d411df68674fe5a81c7190b98c79680194"
+    },
+    {
+      "id": "electric_eel",
+      "file": "electric_eel.glb",
+      "size_bytes": 3609260,
+      "anatomy_triangles": 114436,
+      "rendered_triangles": 114484,
+      "skeleton_bones": 6,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "26d2699e021b14ecb6a0a1a36717868a1c5585b7f8d0d6e409c1943c4ef66d80"
+    },
+    {
+      "id": "mantis_shrimp",
+      "file": "mantis_shrimp.glb",
+      "size_bytes": 3464800,
+      "anatomy_triangles": 119554,
+      "rendered_triangles": 119554,
+      "skeleton_bones": 6,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "c0d22a8c0b0193b4d07379985ec3f9965ea77fa4421fa348bedf6b97865537b9"
+    },
+    {
+      "id": "sea_urchin",
+      "file": "sea_urchin.glb",
+      "size_bytes": 3234096,
+      "anatomy_triangles": 118516,
+      "rendered_triangles": 118516,
+      "skeleton_bones": 6,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "af3056ba77fbc2d99bbb9bb28a695a75f463230badcada51006580590493013d"
+    },
+    {
+      "id": "conch",
+      "file": "conch.glb",
+      "size_bytes": 3274024,
+      "anatomy_triangles": 108666,
+      "rendered_triangles": 108666,
+      "skeleton_bones": 6,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "21728f1d38294a549ed81c7ba7de34ee167d74905d8d6e1814a3aeb54d30ad83"
+    },
+    {
+      "id": "mosasaurus",
+      "file": "mosasaurus.glb",
+      "size_bytes": 3549088,
+      "anatomy_triangles": 117808,
+      "rendered_triangles": 117856,
+      "skeleton_bones": 10,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "3c6e6f53d2408d1f36bb8b225e21d7e713b2170b74b86d2d352250e63cfc6745"
+    },
+    {
+      "id": "plesiosaurus",
+      "file": "plesiosaurus.glb",
+      "size_bytes": 3684256,
+      "anatomy_triangles": 118002,
+      "rendered_triangles": 118050,
+      "skeleton_bones": 10,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "3d2ecd7de7debd34758171f8f74222fccc5d595177010e1e732c3a9b91f78f7f"
+    },
+    {
+      "id": "quetzalcoatlus",
+      "file": "quetzalcoatlus.glb",
+      "size_bytes": 3605652,
+      "anatomy_triangles": 119032,
+      "rendered_triangles": 119080,
+      "skeleton_bones": 8,
+      "animations": [
+        "Flight",
+        "Idle",
+        "Survey"
+      ],
+      "attachments": [
+        "SocketHead",
+        "SocketBack",
+        "SocketLeft",
+        "SocketRight",
+        "SocketTail"
+      ],
+      "pigmented": true,
+      "file_sha256": "2175f2e467e419df8bd6c702a1afba899d9d74a61c1249bde274dc2bac86ee2b"
+    }
+  ]
+}

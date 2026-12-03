@@ -1,0 +1,807 @@
+{
+  "version": 2,
+  "species": [
+    {
+      "id": "microraptor",
+      "name": "小盗龙",
+      "scientific": "Microraptor",
+      "group": "dinosaur",
+      "length_m": 0.85,
+      "path": "res://Assets/Companions/microraptor.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 16272,
+      "rendered_triangles": 16320,
+      "size_bytes": 638956,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "3d234f57be22a0504bce711c2ceb5a8255d8e085c7b1ed2c9d9f71f9f91acecb"
+    },
+    {
+      "id": "velociraptor",
+      "name": "伶盗龙",
+      "scientific": "Velociraptor",
+      "group": "dinosaur",
+      "length_m": 1.9,
+      "path": "res://Assets/Companions/velociraptor.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 14956,
+      "rendered_triangles": 15004,
+      "size_bytes": 573540,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "47a6716e095b129f561742d192ef56ad46f8fed77b5f16891e4dbffa141aa5c9"
+    },
+    {
+      "id": "oviraptor",
+      "name": "窃蛋龙",
+      "scientific": "Oviraptor",
+      "group": "dinosaur",
+      "length_m": 1.7,
+      "path": "res://Assets/Companions/oviraptor.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 15338,
+      "rendered_triangles": 15386,
+      "size_bytes": 583808,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "9f575557ff396945e1b2a7a779b9a88ad5cb0c27c4b05176f9b218f70c98a6ad"
+    },
+    {
+      "id": "therizinosaurus",
+      "name": "镰刀龙",
+      "scientific": "Therizinosaurus",
+      "group": "dinosaur",
+      "length_m": 8.6,
+      "path": "res://Assets/Companions/therizinosaurus.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 14622,
+      "rendered_triangles": 14670,
+      "size_bytes": 534732,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "03f066df2fbcad98084ae54d173be731b09f0e276570851bc08e43379bf3c003"
+    },
+    {
+      "id": "tyrannosaurus",
+      "name": "霸王龙",
+      "scientific": "Tyrannosaurus",
+      "group": "dinosaur",
+      "length_m": 12.3,
+      "path": "res://Assets/Companions/tyrannosaurus.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 17708,
+      "rendered_triangles": 17756,
+      "size_bytes": 619852,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "42fb45721501c44ed090ff909ad800192d2c79e34e7e2d1b663ac3168bcea9fc"
+    },
+    {
+      "id": "spinosaurus",
+      "name": "棘龙",
+      "scientific": "Spinosaurus",
+      "group": "dinosaur",
+      "length_m": 13.5,
+      "path": "res://Assets/Companions/spinosaurus.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 20440,
+      "rendered_triangles": 20488,
+      "size_bytes": 704932,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "502bcb7ad54caec24a09b6256a0f53a569829f2da558c0b5a95cadc6fdb0d9bc"
+    },
+    {
+      "id": "triceratops",
+      "name": "三角龙",
+      "scientific": "Triceratops",
+      "group": "dinosaur",
+      "path": "res://Assets/Companions/triceratops.glb",
+      "rendered_triangles": 21924,
+      "length_m": 8.6,
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 21252,
+      "size_bytes": 834252,
+      "skeleton_bones": 20,
+      "animations": [
+        "Survey",
+        "Idle"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableHarness",
+        "WearableHousing",
+        "WearableBuckles"
+      ],
+      "file_sha256": "a4eea142b42cecd1a9aa982815cb3f446d7c07a3e0b7bc2a03f27c69d6aa653e"
+    },
+    {
+      "id": "stegosaurus",
+      "name": "剑龙",
+      "scientific": "Stegosaurus",
+      "group": "dinosaur",
+      "length_m": 8,
+      "path": "res://Assets/Companions/stegosaurus.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 13746,
+      "rendered_triangles": 13794,
+      "size_bytes": 526140,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "9e60b07590d81dbd636c1fafe237de1feaa9b885ca9937693ada558ec5667b90"
+    },
+    {
+      "id": "ankylosaurus",
+      "name": "甲龙",
+      "scientific": "Ankylosaurus",
+      "group": "dinosaur",
+      "length_m": 7,
+      "path": "res://Assets/Companions/ankylosaurus.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 23312,
+      "rendered_triangles": 23360,
+      "size_bytes": 905132,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "292b22320fc2e52acb1967e14bba1ec6c02bb3068a07e8c5fd796234c22fa0fd"
+    },
+    {
+      "id": "parasaurolophus",
+      "name": "副栉龙",
+      "scientific": "Parasaurolophus",
+      "group": "dinosaur",
+      "length_m": 8.8,
+      "path": "res://Assets/Companions/parasaurolophus.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 12210,
+      "rendered_triangles": 12258,
+      "size_bytes": 446228,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "72cfcb6da2b644a44f18ffbaf313871f3b04fd100d2486b87269c7aaa092a0a3"
+    },
+    {
+      "id": "brachiosaurus",
+      "name": "腕龙",
+      "scientific": "Brachiosaurus",
+      "group": "dinosaur",
+      "length_m": 21,
+      "path": "res://Assets/Companions/brachiosaurus.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 11734,
+      "rendered_triangles": 11782,
+      "size_bytes": 437712,
+      "skeleton_bones": 14,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "9482b2d78b18825508a7c0ce08d5319d3208afbb51670383e4ef70797b951945"
+    },
+    {
+      "id": "bottlenose_dolphin",
+      "name": "宽吻海豚",
+      "scientific": "Tursiops truncatus",
+      "group": "marine",
+      "length_m": 3,
+      "path": "res://Assets/Companions/bottlenose_dolphin.glb",
+      "rendered_triangles": 17100,
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 16712,
+      "size_bytes": 596356,
+      "skeleton_bones": 9,
+      "animations": [
+        "Idle",
+        "Swim",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableHarness",
+        "WearableHousing",
+        "WearableBuckles"
+      ],
+      "file_sha256": "be412d6e63ae62f0daf176a849c783c3c6717e0ec75a64cb96507b48a2cdb75e"
+    },
+    {
+      "id": "humpback_whale",
+      "name": "座头鲸",
+      "scientific": "Megaptera novaeangliae",
+      "group": "marine",
+      "length_m": 14.3,
+      "path": "res://Assets/Companions/humpback_whale.glb",
+      "rendered_triangles": 19460,
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 19072,
+      "size_bytes": 715932,
+      "skeleton_bones": 9,
+      "animations": [
+        "Idle",
+        "Swim",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableHarness",
+        "WearableHousing",
+        "WearableBuckles"
+      ],
+      "file_sha256": "d79ed5d7117c17f67ccbb8e560aaedbc2654e894cfe394ea000085df1cabf0d4"
+    },
+    {
+      "id": "sea_lion",
+      "name": "海狮",
+      "scientific": "Zalophus californianus",
+      "group": "marine",
+      "length_m": 2.2,
+      "path": "res://Assets/Companions/sea_lion.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 6436,
+      "rendered_triangles": 6484,
+      "size_bytes": 282748,
+      "skeleton_bones": 8,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "6e0639800235cbe20b4c9afdf99e86d382b01397edc6ebbc680aa6f41924d82f"
+    },
+    {
+      "id": "sea_otter",
+      "name": "海獭",
+      "scientific": "Enhydra lutris",
+      "group": "marine",
+      "length_m": 1.3,
+      "path": "res://Assets/Companions/sea_otter.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 7276,
+      "rendered_triangles": 7324,
+      "size_bytes": 311504,
+      "skeleton_bones": 8,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "229747b96fa4ad376c112f3b9e85e483dcdca03dfd17f4da1586481c3b65c38b"
+    },
+    {
+      "id": "duck",
+      "name": "鸭",
+      "scientific": "Anas platyrhynchos domesticus",
+      "group": "marine",
+      "length_m": 0.58,
+      "path": "res://Assets/Companions/duck.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 5096,
+      "rendered_triangles": 5144,
+      "size_bytes": 236056,
+      "skeleton_bones": 8,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "1d1ba9257d4aa9cf2d8c3558dc9ec97d83b51ce7931cdb280a8332aae88d4de4"
+    },
+    {
+      "id": "pelican",
+      "name": "鹈鹕",
+      "scientific": "Pelecanus onocrotalus",
+      "group": "marine",
+      "length_m": 1.55,
+      "path": "res://Assets/Companions/pelican.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 5512,
+      "rendered_triangles": 5560,
+      "size_bytes": 240860,
+      "skeleton_bones": 8,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "544a9f674f7e858025a2a5f6fd1a9d94d440511fb0584f76382f826923f715bb"
+    },
+    {
+      "id": "puffer",
+      "name": "河豚",
+      "scientific": "Takifugu rubripes",
+      "group": "marine",
+      "length_m": 0.55,
+      "path": "res://Assets/Companions/puffer.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 5388,
+      "rendered_triangles": 5436,
+      "size_bytes": 237668,
+      "skeleton_bones": 8,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "dad479b6b5779754e7f4db5a913fe07c55701e301f66540b35496c2a688f5c71"
+    },
+    {
+      "id": "small_shark",
+      "name": "小型鲨鱼",
+      "scientific": "Scyliorhinus canicula",
+      "group": "marine",
+      "length_m": 0.83,
+      "path": "res://Assets/Companions/small_shark.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 7384,
+      "rendered_triangles": 7432,
+      "size_bytes": 297992,
+      "skeleton_bones": 8,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "0a8b0fdc3b3bd7ee025b5a21b5a49bf12dc85acec186b2b7f76b376235c89f06"
+    },
+    {
+      "id": "electric_eel",
+      "name": "电鳗",
+      "scientific": "Electrophorus electricus",
+      "group": "marine",
+      "length_m": 1.7,
+      "path": "res://Assets/Companions/electric_eel.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 3780,
+      "rendered_triangles": 3828,
+      "size_bytes": 185264,
+      "skeleton_bones": 6,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "d44c87ea711638561c94653a29073f4a08d3cd1bb3bcfd379c36e2ec820c0c3d"
+    },
+    {
+      "id": "mantis_shrimp",
+      "name": "皮皮虾",
+      "scientific": "Odontodactylus scyllarus",
+      "group": "marine",
+      "length_m": 0.17,
+      "path": "res://Assets/Companions/mantis_shrimp.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 8268,
+      "rendered_triangles": 8268,
+      "size_bytes": 320668,
+      "skeleton_bones": 6,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [],
+      "file_sha256": "95dfe1236376e9ba6232804bf1655e3d27ba1fad92627a17b12c4456d328c588"
+    },
+    {
+      "id": "sea_urchin",
+      "name": "海胆",
+      "scientific": "Strongylocentrotus purpuratus",
+      "group": "marine",
+      "length_m": 0.14,
+      "path": "res://Assets/Companions/sea_urchin.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 13140,
+      "rendered_triangles": 13140,
+      "size_bytes": 439488,
+      "skeleton_bones": 6,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [],
+      "file_sha256": "a2ee2b7733d4d84561215531eaa0eef53d1a48fc4ac88f8a91fdc3a20ea8fc6b"
+    },
+    {
+      "id": "conch",
+      "name": "海螺",
+      "scientific": "Aliger gigas",
+      "group": "marine",
+      "length_m": 0.24,
+      "path": "res://Assets/Companions/conch.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 6394,
+      "rendered_triangles": 6394,
+      "size_bytes": 234892,
+      "skeleton_bones": 6,
+      "animations": [
+        "Idle",
+        "Survey"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [],
+      "file_sha256": "a0c8348efab380f808c04cbb96615ecbae872f5b62f2744a1edb983bc2665813"
+    },
+    {
+      "id": "mosasaurus",
+      "name": "沧龙",
+      "scientific": "Mosasaurus",
+      "group": "marine_reptile",
+      "length_m": 12.6,
+      "path": "res://Assets/Companions/mosasaurus.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 10404,
+      "rendered_triangles": 10452,
+      "size_bytes": 406440,
+      "skeleton_bones": 10,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "fe99ab1aa0f742ca673a509846b18545522d967ba2e824af4a760b53cdeff877"
+    },
+    {
+      "id": "plesiosaurus",
+      "name": "蛇颈龙",
+      "scientific": "Plesiosaurus",
+      "group": "marine_reptile",
+      "length_m": 3.5,
+      "path": "res://Assets/Companions/plesiosaurus.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 7096,
+      "rendered_triangles": 7144,
+      "size_bytes": 302608,
+      "skeleton_bones": 10,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Swim"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "a54698e4544a5122def88f6e63ad2b8c92bc47b302e0a4a6018c54889a29a33a"
+    },
+    {
+      "id": "quetzalcoatlus",
+      "name": "风神翼龙",
+      "scientific": "Quetzalcoatlus",
+      "group": "pterosaur",
+      "length_m": 3.8,
+      "path": "res://Assets/Companions/quetzalcoatlus.glb",
+      "generator": "Three.js + Blender",
+      "anatomy_triangles": 7886,
+      "rendered_triangles": 7934,
+      "size_bytes": 318500,
+      "skeleton_bones": 8,
+      "animations": [
+        "Idle",
+        "Survey",
+        "Flight"
+      ],
+      "attachments": {
+        "head": "SocketHead",
+        "back": "SocketBack",
+        "left": "SocketLeft",
+        "right": "SocketRight",
+        "tail": "SocketTail"
+      },
+      "wearables": [
+        "WearableBeacon",
+        "WearableBuckles",
+        "WearableHarness",
+        "WearableHousing"
+      ],
+      "file_sha256": "7904d6b7ba8c533837d0fa2ca4a7455d40e7ad6996fccb844da5e8a0961becc8"
+    }
+  ]
+}
